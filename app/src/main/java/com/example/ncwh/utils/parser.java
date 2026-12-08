@@ -1,4 +1,22 @@
 package com.example.ncwh.utils;
 
-public class parser {
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class BarboraHtmlParser {
+    public static String getDiscountFromBarbora(InputStream stream) throws IOException {
+        BufferedReader r = new BufferedReader(new InputStreamReader(stream));
+        for (String line; (line = r.readLine()) != null; ) {
+            Matcher m = Pattern.compile("id=\"promoColouredContainer\">(.*)").matcher(line);
+            if(m.find()){
+                String productStatus = m.group(1).split("</")[0];
+                return productStatus;
+            }
+        }
+        return "";
+    }
 }
