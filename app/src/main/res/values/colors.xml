@@ -2,4 +2,9 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="burntRose">#8C2F39</color>
+    <color name="fern">#4A6E3E</color>
+    <color name="goldenOrange">#E79C22</color>
+    <color name="midnightViolet">#0A0420</color>
+    <color name="darkAmethyst">#11053E</color>
 </resources>
