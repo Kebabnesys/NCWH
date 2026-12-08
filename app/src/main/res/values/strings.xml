@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">NCWH</string>
+    <string name="list">Monitored grocery discounts list:</string>
+    <string name="add">Add Link</string>
+    <string name="save">Save</string>
+    <string name="url">Product URL</string>
 </resources>
